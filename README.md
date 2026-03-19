@@ -21,14 +21,14 @@ The complete project (including all code, notebooks, documentation, and the full
 
 ## Project Summary
 
-**TADA** is a production-oriented AI system designed to automate multilingual content workflows for **SWI swissinfo.ch**.
+TADA is a production-oriented AI system designed to automate multilingual content workflows for SWI swissinfo.ch.
 
 It automates the full pipeline from article ingestion to draft publication:
 
-- Ingests publication events from the SRG Publication Data Platform via **Kafka**
+- Ingests publication events from the SRG Publication Data Platform via Kafka
 - Translates and adapts articles into multiple target languages using LLMs
 - Applies language-specific editorial and stylistic rules
-- Automatically creates draft articles in WordPress Multisite** via REST API
+- Automatically creates draft articles in WordPress Multisite via REST API
 - Enables human editorial verification before final publication
 
 ### Key characteristics

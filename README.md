@@ -7,9 +7,7 @@
 ## Author
 
 **Viktor Suter** — Co-author of the TADA project.
-This repository serves as submission for the CAS Applied Data Science final project.
-
-The project was developed in collaboration with David Schwelien.
+This repository serves as submission for the CAS Applied Data Science final project. The project was developed in collaboration with David Schwelien.
 
 ---
 
